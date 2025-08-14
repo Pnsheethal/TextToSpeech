@@ -1,0 +1,78 @@
+/* style.css */
+.hero {
+    background-image: url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    text-align: center;
+    color: white;
+    animation: fadeIn 2s ease-in-out;
+}
+.hero h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    animation: slideDown 1.5s ease-in-out;
+}
+.hero p {
+    font-size: 1.3rem;
+    max-width: 700px;
+    margin: 0 auto;
+    animation: fadeIn 3s ease-in-out;
+}
+
+/* Card Styling */
+.card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Button Styling */
+.stButton>button {
+    background-color: #4CAF50;
+    color: white;
+    font-size: 1rem;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.stButton>button:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+/* Text Animations */
+.fadeScale {
+    animation: fadeScale 2s ease-in-out forwards;
+}
+@keyframes fadeScale {
+    0% {opacity: 0; transform: scale(0.8);}
+    100% {opacity: 1; transform: scale(1);}
+}
+
+/* Hero additional animation */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+@keyframes slideDown {
+    from {transform: translateY(-50px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+/* Highlight paragraph hover effect */
+p:hover {
+    color: #ffdd57;
+    transition: color 0.3s ease;
+}
